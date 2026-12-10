@@ -1,0 +1,8 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+.pytest_cache/
+data/raw/
+data/*.zip
+data/*.xlsx
